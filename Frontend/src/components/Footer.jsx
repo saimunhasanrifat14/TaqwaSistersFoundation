@@ -1,0 +1,22 @@
+import { BriefcaseBusiness, HeartHandshake, Mail, MapPin, Phone, Share2 } from 'lucide-react'
+
+const Footer = () => {
+  const go = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  return (
+    <footer className="bg-forest-950 text-white">
+      <div className="container-main grid gap-10 px-5 py-14 md:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
+        <div>
+          <div className="flex items-center gap-3"><span className="grid h-10 w-10 place-items-center rounded-full bg-white/10"><HeartHandshake size={21} /></span><div><strong>Hope Foundation</strong><small className="block text-xs text-white/55">Compassion in action</small></div></div>
+          <p className="mt-5 max-w-xs text-sm leading-7 text-white/65">Working to support dignity, opportunity, and hope in communities that need it most.</p>
+          <div className="mt-5 flex gap-2"><a href="#" aria-label="Facebook" className="grid h-9 w-9 place-items-center rounded-full border border-white/15 text-white/75 hover:bg-white/10"><Share2 size={16} /></a><a href="#" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full border border-white/15 text-white/75 hover:bg-white/10"><HeartHandshake size={16} /></a><a href="#" aria-label="LinkedIn" className="grid h-9 w-9 place-items-center rounded-full border border-white/15 text-white/75 hover:bg-white/10"><BriefcaseBusiness size={16} /></a></div>
+        </div>
+        <div><h3 className="mb-5 font-bold">Explore</h3><div className="space-y-3 text-sm text-white/65"><button onClick={() => go('about')} className="block hover:text-white">About Us</button><button onClick={() => go('impact')} className="block hover:text-white">Our Impact</button><button onClick={() => go('transparency')} className="block hover:text-white">Transparency</button><button onClick={() => go('contact')} className="block hover:text-white">Contact</button></div></div>
+        <div><h3 className="mb-5 font-bold">Our Programs</h3><div className="space-y-3 text-sm text-white/65"><button onClick={() => go('programs')} className="block hover:text-white">Education</button><button onClick={() => go('programs')} className="block hover:text-white">Basic Needs</button><button onClick={() => go('programs')} className="block hover:text-white">Healthcare</button><button onClick={() => go('programs')} className="block hover:text-white">Emergency Relief</button></div></div>
+        <div><h3 className="mb-5 font-bold">Contact</h3><div className="space-y-4 text-sm text-white/65"><p className="flex gap-3"><Mail size={17} className="shrink-0 text-gold-400" />[email placeholder]</p><p className="flex gap-3"><Phone size={17} className="shrink-0 text-gold-400" />[phone placeholder]</p><p className="flex gap-3"><MapPin size={17} className="shrink-0 text-gold-400" />[office address placeholder]</p></div></div>
+      </div>
+      <div className="border-t border-white/10"><div className="container-main flex flex-col gap-4 px-5 py-5 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between"><p>© {new Date().getFullYear()} Hope Foundation. All rights reserved.</p><div className="flex flex-wrap gap-5"><a href="#">Privacy Policy</a><a href="#">Donation Policy</a><a href="#">Terms & Conditions</a></div></div></div>
+    </footer>
+  )
+}
+
+export default Footer
