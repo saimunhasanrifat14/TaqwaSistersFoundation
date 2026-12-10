@@ -21,6 +21,7 @@ const DonationSection = () => {
   const formattedAmount = useMemo(() => Number.isFinite(selectedAmount) && selectedAmount > 0 ? `৳${selectedAmount.toLocaleString()}` : '—', [selectedAmount])
 
   const selectAmount = (value) => { setCustom(false); setAmount(value); setErrors((e) => ({ ...e, amount: '' })) }
+  
   const submit = (e) => {
     e.preventDefault()
     const next = {}
@@ -44,7 +45,7 @@ const DonationSection = () => {
   return (
     <section id="donate" className="section-padding bg-white">
       <div className="container-main">
-        <SectionHeading eyebrow="Make a Donation" title="Be the Reason Someone Smiles Today" description="Choose an amount, select your preferred payment method, and support a cause that matters." />
+        <SectionHeading eyebrow="Make a Donation" title="Stand Beside a Family in Bangladesh" description="Choose an amount, select a payment method, and help practical support reach people who need it." />
         <form onSubmit={submit} noValidate className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-[0_18px_60px_rgba(16,39,29,.09)]">
           <div className="grid lg:grid-cols-[1fr_350px]">
             <div className="p-6 md:p-9">

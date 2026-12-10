@@ -3,11 +3,8 @@ import Footer from '../components/Footer'
 import HeroSection from '../sections/HeroSection'
 import AboutSection from '../sections/AboutSection'
 import ProgramsSection from '../sections/ProgramsSection'
-import TransparencySection from '../sections/TransparencySection'
-import ImpactSection from '../sections/ImpactSection'
-import CampaignSection from '../sections/CampaignSection'
+import ActivityGallery from '../sections/ActivityGallery'
 import DonationSection from '../sections/DonationSection'
-import AccountabilitySection from '../sections/AccountabilitySection'
 import ContactSection from '../sections/ContactSection'
 
 const Home = () => (
@@ -17,11 +14,8 @@ const Home = () => (
       <HeroSection />
       <AboutSection />
       <ProgramsSection />
-      <TransparencySection />
-      <ImpactSection />
-      <CampaignSection />
+      <ActivityGallery />
       <DonationSection />
-      <AccountabilitySection />
       <ContactSection />
     </main>
     <Footer />

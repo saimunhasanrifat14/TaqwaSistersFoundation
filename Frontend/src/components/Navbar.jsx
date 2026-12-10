@@ -2,8 +2,12 @@ import { useEffect, useState } from 'react'
 import { HeartHandshake, Menu, X } from 'lucide-react'
 
 const links = [
-  ['Home', 'home'], ['About Us', 'about'], ['Our Programs', 'programs'],
-  ['Our Impact', 'impact'], ['Transparency', 'transparency'], ['Contact', 'contact'],
+  ['Home', 'home'],
+  ['About Us', 'about'],
+  ['What We Do', 'programs'],
+  ['Our Activities', 'activities'],
+  ['Donate', 'donate'],
+  ['Contact', 'contact'],
 ]
 
 const Navbar = () => {

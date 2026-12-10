@@ -1,11 +1,11 @@
-import { ArrowRight, BookOpen, HeartPulse, PackageCheck, Umbrella } from 'lucide-react'
+import { ArrowRight, HeartPulse, Home, PackageCheck, Umbrella } from 'lucide-react'
 import SectionHeading from '../components/SectionHeading'
 
 const programs = [
-  { icon: BookOpen, title: 'Education Support', text: 'Helping children access education through school supplies, books, and learning resources.', number: '01' },
-  { icon: PackageCheck, title: 'Food and Basic Needs', text: 'Supporting families facing food insecurity with essential food and daily necessities.', number: '02' },
-  { icon: HeartPulse, title: 'Healthcare Assistance', text: 'Helping people access basic medical support and essential healthcare services.', number: '03' },
-  { icon: Umbrella, title: 'Emergency Relief', text: 'Providing urgent assistance during floods, natural disasters, and other emergencies.', number: '04' },
+  { icon: PackageCheck, title: 'Food Assistance', text: 'Providing essential groceries and nutritious meals to families facing food insecurity.', number: '01' },
+  { icon: Umbrella, title: 'Emergency Relief', text: 'Responding to urgent needs caused by floods, storms, fire, and other emergencies.', number: '02' },
+  { icon: HeartPulse, title: 'Healthcare Support', text: 'Helping vulnerable people access basic medical care, medicines, and health support.', number: '03' },
+  { icon: Home, title: 'Support for Families', text: 'Offering practical assistance for disadvantaged households to meet everyday needs.', number: '04' },
 ]
 
 const ProgramsSection = () => (
