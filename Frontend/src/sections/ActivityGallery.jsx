@@ -2,22 +2,31 @@ import { useState } from 'react'
 import { ArrowLeft, ArrowRight, Image } from 'lucide-react'
 import SectionHeading from '../components/SectionHeading'
 
-// Replace these editable placeholders with approved photos and activity details.
 const activities = [
   {
-    title: 'Community Food Assistance',
-    description: 'Example activity layout for showing food and essential supply distribution in a community.',
-    image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1400&q=85',
+    title: 'Flood Relief',
+    description: 'Providing food and essential supplies to families affected by floods in Bangladesh.',
+    image: '/PreviousWork/PreviousWorkIMG1.jpg',
   },
   {
-    title: 'Support for Flood-Affected Families',
-    description: 'Example activity layout for documenting emergency support and relief work.',
-    image: 'https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=1400&q=85',
+    title: 'Medical Assistance',
+    description: 'Helping people receive necessary medical treatment when they cannot afford hospital expenses.',
+    image: '/PreviousWork/PreviousWorkIMG2.jpg',
   },
   {
-    title: 'Healthcare Outreach',
-    description: 'Example activity layout for volunteers supporting basic medical needs.',
-    image: 'https://images.unsplash.com/photo-1576765608866-5b51046452be?auto=format&fit=crop&w=1400&q=85',
+    title: 'Clean Drinking Water',
+    description: 'Installing water taps in communities to improve access to clean drinking water.',
+    image: '/PreviousWork/PreviousWorkIMG3.jpg',
+  },
+  {
+    title: 'Livelihood Support',
+    description: 'Providing rickshaws to individuals so they can earn an income and support their families.',
+    image: '/WhatWeDo/WhatWeDoIMG4.PNG',
+  },
+  {
+    title: 'Medical Assistance',
+    description: 'Helping people who cannot afford medical treatment by supporting their hospital bills and healthcare expenses.',
+    image: '/WhatWeDo/WhatWeDoIMG3.PNG',
   },
 ]
 
@@ -31,19 +40,16 @@ const ActivityGallery = () => {
     <section id="activities" className="section-padding bg-white">
       <div className="container-main">
         <SectionHeading
-          eyebrow="Previous Work"
-          title="Activities Close to Our Communities"
-          description="A simple gallery for sharing approved stories and photographs of the foundation’s work."
+          eyebrow="OUR WORK"
+          title="Our Work in Bangladesh"
+          description="A look at practical support provided to individuals and families across Bangladesh."
         />
-        <p className="mx-auto -mt-7 mb-8 max-w-2xl rounded-md border border-amber-200 bg-amber-50 px-4 py-3 text-center text-xs leading-5 text-amber-900">
-          Sample gallery only — replace all images and descriptions with verified foundation activities before publication.
-        </p>
 
         <div className="grid overflow-hidden rounded-xl border border-slate-200 bg-cream-50 lg:grid-cols-[1.45fr_.55fr]">
           <div className="relative min-h-95 md:min-h-120">
-            <img key={activity.image} src={activity.image} alt="Placeholder humanitarian activity" className="absolute inset-0 h-full w-full object-cover" />
+            <img key={activity.image} src={activity.image} alt={activity.title} className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-x-0 bottom-0 h-36 bg-linear-to-t from-forest-950/80 to-transparent" />
-            <div className="absolute bottom-5 left-5 flex items-center gap-2 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-forest-900"><Image size={14} /> Activity gallery placeholder</div>
+            <div className="absolute bottom-5 left-5 flex items-center gap-2 rounded-full bg-white/95 px-3 py-2 text-xs font-bold text-forest-900"><Image size={14} /> Foundation activity</div>
           </div>
           <div className="flex flex-col justify-between p-7 md:p-9">
             <div>
@@ -55,7 +61,7 @@ const ActivityGallery = () => {
               <div className="mb-5 flex gap-2">
                 {activities.map((item, index) => (
                   <button
-                    key={item.title}
+                    key={`${item.title}-${index}`}
                     type="button"
                     aria-label={`Show activity ${index + 1}`}
                     onClick={() => setCurrent(index)}

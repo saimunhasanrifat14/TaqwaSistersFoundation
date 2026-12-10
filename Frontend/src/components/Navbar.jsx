@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
-import { HeartHandshake, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 
 const links = [
   ['Home', 'home'],
   ['About Us', 'about'],
   ['What We Do', 'programs'],
-  ['Our Activities', 'activities'],
+  ['Our Work', 'activities'],
   ['Donate', 'donate'],
   ['Contact', 'contact'],
 ]
@@ -29,8 +29,8 @@ const Navbar = () => {
     <header className={`fixed inset-x-0 top-0 z-50 transition-all ${scrolled ? 'border-b border-slate-200/70 bg-white/95 shadow-sm backdrop-blur-md' : 'bg-white/95'}`}>
       <nav className="container-main flex h-20 items-center justify-between px-5">
         <button onClick={() => scrollTo('home')} className="flex items-center gap-3 text-left" aria-label="Go to homepage">
-          <span className="grid h-11 w-11 place-items-center rounded-full bg-forest-900 text-white"><HeartHandshake size={23} /></span>
-          <span><strong className="block text-lg leading-none text-forest-950">Hope Foundation</strong><small className="mt-1 block text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500">Compassion in action</small></span>
+          <img src="/Logo/Logo.PNG" alt="Taqwa Sisters Foundation logo" className="h-12 w-12 rounded-full object-contain" />
+          <span><strong className="block text-lg leading-none text-forest-950">TAQWA SISTERS FOUNDATION</strong><small className="mt-1 block text-[10px] font-bold uppercase tracking-[0.18em] text-slate-500">Compassion Through Practical Action</small></span>
         </button>
         <div className="hidden items-center gap-7 lg:flex">
           {links.map(([label, id]) => <button key={id} onClick={() => scrollTo(id)} className="text-sm font-semibold text-slate-700 transition hover:text-forest-700">{label}</button>)}
