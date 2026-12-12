@@ -4,7 +4,7 @@ import HeroSection from '../sections/HeroSection'
 import AboutSection from '../sections/AboutSection'
 import ProgramsSection from '../sections/ProgramsSection'
 import ActivityGallery from '../sections/ActivityGallery'
-import DonationSection from '../sections/DonationSection'
+import ManualDonationSection from '../sections/ManualDonationSection'
 import ContactSection from '../sections/ContactSection'
 
 const Home = () => (
@@ -15,7 +15,7 @@ const Home = () => (
       <AboutSection />
       <ProgramsSection />
       <ActivityGallery />
-      <DonationSection />
+      <ManualDonationSection />
       <ContactSection />
     </main>
     <Footer />
