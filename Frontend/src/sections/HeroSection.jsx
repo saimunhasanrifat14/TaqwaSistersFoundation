@@ -4,7 +4,7 @@ const HeroSection = () => {
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
   return (
     <section id="home" className="relative min-h-[720px] overflow-hidden pt-20">
-      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "linear-gradient(90deg, rgba(16,39,29,.96) 0%, rgba(16,39,29,.84) 45%, rgba(16,39,29,.24) 78%), url('/Hero/HeroIMG.PNG')" }} />
+      <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: "linear-gradient(90deg, rgba(16,39,29,.96) 0%, rgba(16,39,29,.84) 45%, rgba(16,39,29,.24) 78%), url('/Hero/HeroIMG.jpg')" }} />
       <div className="container-main relative flex min-h-[640px] items-center px-5 py-16">
         <div className="max-w-[900px] text-white">
           <div className="mb-6 flex items-center gap-3"><span className="h-px w-10 bg-red-500" /><p className="text-xs font-bold tracking-[0.22em] text-red-300">COMPASSION INTO MEANINGFUL ACTION</p></div>

@@ -4,13 +4,13 @@ import SectionHeading from '../components/SectionHeading'
 
 const activities = [
   {
-    title: 'Flood Relief',
-    description: 'Providing food and essential supplies to families affected by floods in Bangladesh.',
+    title: 'Winter Blanket Drive',
+    description: 'Providing warm blankets to families in need across Bangladesh.',
     image: '/PreviousWork/PreviousWorkIMG1.jpg',
   },
   {
-    title: 'Medical Assistance',
-    description: 'Helping people receive necessary medical treatment when they cannot afford hospital expenses.',
+    title: 'Emergency Relief',
+    description: 'During floods and natural disasters, we deliver essential food and emergency support to affected communities.',
     image: '/PreviousWork/PreviousWorkIMG2.jpg',
   },
   {

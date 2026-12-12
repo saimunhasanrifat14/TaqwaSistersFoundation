@@ -24,6 +24,99 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }
 
+.campaign-banner {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 550px;
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+  background-image: var(--campaign-banner-image);
+}
+
+.campaign-banner__fade {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(to left, rgba(23, 56, 40, .9), rgba(23, 56, 40, .65) 48%, transparent);
+}
+
+.campaign-banner__image {
+  display: none;
+}
+
+.campaign-banner__content {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.5rem;
+  left: 1.25rem;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.campaign-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .campaign-banner__content {
+    top: 0;
+    right: 4%;
+    bottom: 0;
+    left: auto;
+    width: min(46%, 520px);
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
 @media (max-width: 767px) {
+  .campaign-banner {
+    display: flex;
+    min-height: 0;
+    aspect-ratio: auto;
+    flex-direction: column;
+    background-image: none;
+  }
+
+  .campaign-banner__fade {
+    display: none;
+  }
+
+  .campaign-banner__image {
+    display: block;
+    width: 100%;
+    height: clamp(240px, 65vw, 320px);
+    flex: none;
+    background-image: var(--campaign-banner-image);
+    background-position: center;
+    background-size: cover;
+  }
+
+  .campaign-banner__content {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    max-width: none;
+    padding: 2rem 1.25rem;
+    align-items: flex-start;
+    background: #173828;
+    text-align: left;
+  }
+
+  .campaign-banner__actions {
+    margin-top: 1.5rem;
+  }
+
   .section-padding { padding: 4rem 1rem; }
 }
